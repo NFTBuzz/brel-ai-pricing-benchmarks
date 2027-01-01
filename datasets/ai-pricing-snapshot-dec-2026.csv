@@ -1,0 +1,108 @@
+article,table,col1,col2,col3,col4
+claude-pricing-guide,1,Free,$0,$0,Baseline rolling 5-hr & weekly cap
+claude-pricing-guide,1,Pro,$20/mo,"$17/mo ($200/yr, ~17% off)",1x paid baseline (~5x Free)
+claude-pricing-guide,1,Max,$100/mo,Monthly only,5x Pro (5-hr & weekly)
+claude-pricing-guide,1,Ultra,$200/mo,Monthly only,10x Pro weekly; no 5-hr cap*
+claude-pricing-guide,1,Team Standard,$25/seat/mo,$20/seat/mo (20% off),Higher than Pro per seat
+claude-pricing-guide,1,Team Premium,$125/seat/mo,$100/seat/mo (20% off),5x Team Standard
+claude-pricing-guide,1,Enterprise,Annual contract,$20/seat/mo base + API usage,Metered per token at API rates
+claude-pricing-guide,2,Haiku 5.5 (≤100K prompt),$0.10,$0.50,$0.125 / $0.20
+claude-pricing-guide,2,Haiku 5.5 (>100K prompt),$0.50,$2.50,$0.625 / $1.00
+claude-pricing-guide,2,Sonnet 5.6 / 5.5,$2.00,$10.00,$2.50 / $4.00
+claude-pricing-guide,2,Opus 5.6 / 5.5,$4.00,$20.00,$5.00 / $8.00
+claude-pricing-guide,2,Fable 5.2,$8.00,$40.00,Multiplier-based
+claude-vs-chatgpt,1,Active Model Lineup,"Haiku 5.5, Sonnet 5.6, Opus 5.6, Fable 5.2","GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol, GPT-6.3 Astra (superseding GPT-5 & o3/o4-mini)",
+claude-vs-chatgpt,1,Consumer Pricing,Free ($0); Pro $20/mo ($17 annual); Max $100 (5× + $100 API credits); Ultra $200 (10×–20× + $200 API credits),"Free ($0, ads in select mkts); Go $8/mo; Plus $20/mo; Pro $100 / $200 / $500/mo",
+claude-vs-chatgpt,1,Team / Enterprise,Team Std $25/seat ($20 annual; pooled API credits up to $500); Team Prem $125 ($100 annual); Ent ~$20 base + API,"Business $25/seat ($20 annual, 2-seat min, SSO/SOC 2); Enterprise custom",
+claude-vs-chatgpt,1,Context Window,1M tokens across frontier tiers (500K+ noted on select Ent),1.05M tokens across GPT-6 lineup,
+claude-vs-chatgpt,1,Coding Agent,Claude Code (CLI/terminal) + Artifacts + MCP connectors,Codex + Work unified inside ChatGPT,
+claude-vs-chatgpt,1,Desktop / Autonomous Agent,"Cowork (macOS/Windows local folder access, built-in browser, scheduled tasks, plugins)","Unified Work/Codex agents, Deep Research, Custom GPTs",
+claude-vs-chatgpt,1,Writing Tone,"Natural, direct, less template-driven prose; strong editorial restraint","Adaptable, structured; can lean formulaic without tight style prompts",
+claude-vs-chatgpt,1,Multimodal (Image/Video),Visual/doc analysis & interactive Artifacts; no flagship native image or video generation studio,"Native GPT Image (e.g., GPT-Image-2.6); Sora retired Apr/Sep 2026",
+claude-vs-chatgpt,1,Voice Mode,Solid mobile natural voice chat,Industry benchmark interruptible Live/Advanced Voice,
+claude-vs-chatgpt,1,Web Search & Research,Built-in web search + Cowork side-panel browsing,Web search + dedicated autonomous Deep Research reports,
+claude-vs-chatgpt,1,Memory & Workspaces,"Projects (persistent docs/context), chat history, Incognito mode","Cross-chat Memory, Projects, Custom GPTs, Temporary Chat",
+claude-vs-chatgpt,1,Default Training Policy,Personal Free/Pro/Max/Claude Code opted in unless toggled off; Team/Ent/API exempt,Personal Free/Go/Plus/Pro opted in unless toggled off; Business/Ent/API exempt,
+claude-vs-chatgpt,2,Lightweight / High-Volume,Haiku 5.5: $0.10 / $0.50 (≤100K); $0.50 / $2.50 (>100K),$0.01 (≤100K); $0.05 (>100K),GPT-6 Luna: $0.10 / $0.50
+claude-vs-chatgpt,2,Fast Visual / Computer Use,—,—,GPT-6.1 Terra: $1.00 / $5.00
+claude-vs-chatgpt,2,Balanced Flagship,Sonnet 5.6: $2.00 / $10.00,$0.10,GPT-6.2 Sol: $2.00 / $10.00
+claude-vs-chatgpt,2,Deep Reasoning,Opus 5.6: $4.00 / $20.00,$0.20,GPT-6.3 Astra: $8.00 / $40.00
+claude-vs-chatgpt,2,Ultra-Heavy Specialized,Fable 5.2: $8.00 / $40.00,$0.20,GPT Image: ~$8 / $30 (Sora API retired Sep 2026)
+chatgpt-free-trial-plus,1,Free,$0,$0,Yes (select regions)
+chatgpt-free-trial-plus,1,Go,$8/mo*,Monthly only,Yes (select regions)
+chatgpt-free-trial-plus,1,Plus,$20/mo,Monthly only,No (ad-free)
+chatgpt-free-trial-plus,1,Pro (100 / 200 / 500),$100 / $200 / $500,Monthly only,No (ad-free)
+chatgpt-free-trial-plus,1,Business Standard,$25/seat,$20/seat/mo,No (ad-free)
+chatgpt-free-trial-plus,1,Business Premium,$125/seat,$100/seat/mo,No (ad-free)
+n8n-pricing,1,Community Edition,Self-hosted,€0 / $0,€0 / $0
+n8n-pricing,1,Starter,n8n Cloud,€24/mo,€20/mo (€240/yr)
+n8n-pricing,1,Pro,n8n Cloud,€60/mo,€50/mo (€600/yr)
+n8n-pricing,1,Business,Self-hosted only,€800/mo,"€667/mo (€8,004/yr)"
+n8n-pricing,1,Enterprise,Cloud or Self-hosted,Custom,Custom
+n8n-pricing,2,Hetzner Cloud CX22,"2 vCPU, 4 GB RAM, 40 GB NVMe (x86)",~€5.49/mo (~$6),Fixed hourly/monthly; 20 TB EU traffic (US ~20% higher); best price/performance single-node VPS
+n8n-pricing,2,Hetzner Cloud CAX11,"2 ARM vCPU, 4 GB RAM, 40 GB NVMe",~€5.99–€6.49/mo,Fixed ARM64 instance; check third-party community Docker image ARM compatibility
+n8n-pricing,2,DigitalOcean Droplet (2 GB),"1 vCPU, 2 GB RAM, 50 GB SSD",$12/mo,"Per-second / monthly cap; fine for light workflows, tight under heavy binary payloads"
+n8n-pricing,2,DigitalOcean Droplet (4 GB),"2 vCPU, 4 GB RAM, 80 GB SSD",$24/mo ($28 Intel/AMD),Solid managed UX & US/global regions; slightly pricier than n8n Cloud Starter (€20 annual)
+n8n-pricing,2,Render Starter,"0.5 CPU, 512 MB RAM (always-on)",$7/mo (+$25 Pro workspace),Hobby ($0) sleeps after 15m idle (breaks webhooks!); 1–2 CPU / 2–4 GB climbs to $25–$85+/mo
+n8n-pricing,2,Railway Hobby,Usage-based (up to 48 GB specs),$5/mo base (incl. $5 credit),Metered ~$20/vCPU-mo + ~$10/GB-mo RAM; an always-on 1 vCPU / 1 GB app bills ~$30/mo before credits
+n8n-pricing,3,Hetzner CX22 (Community),~€65.88 (~$72),~$15 DNS + snapshots,~$87–$105/yr
+n8n-pricing,3,DigitalOcean 4 GB (Community),$288/yr ($24/mo),~$15 DNS + snapshots,~$303–$360/yr
+n8n-pricing,3,n8n Cloud Starter (annual),€240/yr (€20/mo),$0 (managed),€240/yr
+n8n-pricing,3,"n8n Cloud Pro (annual, 10K)",€600/yr (€50/mo),$0 (managed),€600/yr
+best-ai-coding-assistant,1,GitHub Copilot,$10/mo Pro; $19/seat Business,"Yes ($0; ~2,000 completions/mo, Auto models)","VS Code, JetBrains, Neovim, Visual Studio, Xcode, CLI"
+best-ai-coding-assistant,1,Cursor (Grok Build),$8 Plus / $30 Premium (X Sub); legacy $20 Pro,Yes ($0 starter allowance),Dedicated VS Code fork
+best-ai-coding-assistant,1,Windsurf,$20/mo Pro; $200/mo Max,"Yes ($0; unlimited Tab, light Cascade quota)",Dedicated editor + plugins
+best-ai-coding-assistant,1,JetBrains AI Assistant,$10/mo Pro ($100/yr); $30/mo Ultimate,Yes (3 credits/30 days; IDE license rules apply),JetBrains IDEs & Air
+best-ai-coding-assistant,1,Kiro (AWS),$20/mo Pro; $20/seat Teams,Yes (50 credits/mo),"Dedicated IDE, CLI, web"
+best-ai-coding-assistant,1,Cline,$0 OSS BYOK ($9.99/mo optional Cline Pass),Yes (free Apache 2.0 extension; bring own key/local),VS Code (& terminal integration)
+best-ai-coding-assistant,1,Tabnine (Tricentis),~$39/seat Code Asst; ~$59/seat Agentic (annual),No (discontinued),"VS Code, JetBrains, Eclipse, Visual Studio"
+best-ai-coding-assistant,1,Amazon Q Developer,"$19/user/mo Pro (sunset Apr 30, 2027)","Existing users only (closed May 15, 2026)","VS Code, JetBrains, CLI"
+best-ai-coding-assistant,2,Lowest cost + unlimited completions,Windsurf Free ($0) or Copilot Pro ($10),$0–$10,Windsurf Free caps agent use; Copilot Pro gives $15 credit value
+best-ai-coding-assistant,2,Heavy multi-file agent loops on Claude/GPT,Copilot Pro+ ($39) / Max ($100),$39–$100,Token credit burn fluctuates with context window size
+best-ai-coding-assistant,2,Zero third-party vendor training / local control,Cline + local Ollama (or corporate Bedrock),$0 + hardware / direct API,No managed cloud index or enterprise SLA unless self-built
+best-ai-coding-assistant,2,Strict on-prem / air-gapped enterprise,Tabnine Agentic,~$59/seat (annual quote),Higher seat cost and slower sales procurement
+best-ai-coding-assistant,2,Spec-first greenfield & AWS shop,Kiro Pro / Teams,$20/seat,Credit multipliers vary by task and model weight
+best-ai-coding-tools,1,CLI / Terminal Agent,Claude Code,Proprietary (Anthropic),No (not on Free)
+best-ai-coding-tools,1,CLI / Terminal Agent,OpenAI Codex CLI,Proprietary / API,Light ChatGPT Free caps
+best-ai-coding-tools,1,CLI / Terminal Agent,Gemini CLI / agy,Google ecosystem,API key quotas (Flash)
+best-ai-coding-tools,1,CLI / Terminal Agent,Aider,Open source (Apache 2.0),$0 tool (BYOK / Ollama)
+best-ai-coding-tools,1,CLI / Terminal Agent,OpenCode,Open source (MIT),Daily free models
+best-ai-coding-tools,1,Autonomous PR Agent,Devin,Proprietary (Cognition),$0 limited sandbox
+best-ai-coding-tools,1,Autonomous PR Agent,GitHub Copilot Agent,Proprietary (GitHub),$0 trial credits
+best-ai-coding-tools,1,Autonomous PR Agent,Google Jules,Proprietary (Google),15 tasks/24h (3 conc.)
+best-ai-coding-tools,1,Sandbox / App Builder,Replit,Hosted cloud IDE,Restricted trial
+best-ai-coding-tools,1,Sandbox / App Builder,v0 (by Vercel),Generative UI/app,"$5 one-time, 7 msgs/day"
+best-ai-coding-tools,1,AI Code Reviewer,CodeRabbit,PR bot SaaS,Free for public OSS repos
+best-ai-coding-tools,1,AI Code Reviewer,Greptile,Codebase-graph PR AI,100 credits (2-wk trial)
+best-ai-coding-tools,1,AI Code Reviewer,Graphite,Stacked PRs + AI,Hobby free (personal)
+best-ai-coding-tools,2,GitHub Copilot Business + Greptile (~300 credits/mo),$190 + $300 = $490/mo,"$5,880/yr",Low seat cost; variable PR credit spend
+best-ai-coding-tools,2,Claude Code Team Std ($25) + CodeRabbit Essentials ann. ($24),$250 + $240 = $490/mo,"$5,880/yr",Strong local agent + deep PR review; strict caps
+best-ai-coding-tools,2,Devin Teams ($80 + 10 × $40) + Graphite Team ($40),$480 + $400 = $880/mo,"$10,560/yr",Autonomous cloud PRs + stacked merge queues
+best-ai-coding-tools,2,Aider (BYOK) + Open-Source CI checks,API tokens only (varies),Unbundled,Maximum privacy/control; self-managed spend
+best-ai-video-generator,1,Google Veo 3.1 / Flow,50 credits/day (~5 Lite clips),SynthID imperceptible (+ preview marks),No on free consumer preview
+best-ai-video-generator,1,OpenAI Sora,Discontinued,N/A,N/A
+best-ai-video-generator,1,Runway (Gen-4 / 4.5),125 credits one-time only,Visible Runway watermark,No (non-commercial)
+best-ai-video-generator,1,Kling AI,~66 daily credits,Visible watermark,No (personal only)
+best-ai-video-generator,1,Luma Ray / Dream Machine,Limited free trial credits,Visible attribution mark,No (personal only)
+best-ai-video-generator,1,Pika,0 monthly credits included,Watermark-free on all tiers,No (even with credit packs)
+best-ai-video-generator,1,Hailuo (MiniMax),Small trial / daily bonus,Visible watermark,No (personal only)
+best-ai-video-generator,1,Seedance (Dreamina),~120 daily credits (US),Visible Dreamina watermark,No on free tier
+best-ai-video-generator,1,Wan 2.1 / 2.2 (Open-Weight),Unlimited locally (GPU cost),None,Yes (Apache 2.0 weights)
+best-ai-video-generator,1,PixVerse,60 sign-up + 30–60 daily,Visible PixVerse watermark,No (personal only)
+best-ai-video-generator,2,Google Flow Free,$0,~20–40s/day (Lite),2–3/day (watermarked / non-commercial)
+best-ai-video-generator,2,Runway Standard (Gen-4.5),$15/mo ($12 annual),~52s total (625 cr ÷ 12 cr/s),~3–4 usable 5s shots/mo
+best-ai-video-generator,2,Kling Standard (paid),$8.80/mo renewal,Varies by res/audio (660 cr),Higher at 720p silent; tighter at 4K+audio
+best-ai-video-generator,2,Wan 2.2 Local (24 GB GPU),$0 software,Unlimited,Unlimited (electricity + render time)
+best-ai-detector,1,Turnitin AI Writing Detection,Universities & K–12 institutions,None (no student/solo accounts),Institutional quote only (~$5.95–$6.70/FTE public-record benchmark)
+best-ai-detector,1,GPTZero,"Educators, writers, SMB teams","10,000 words/mo",$12.99/mo annual ($23.99 monthly) Premium; $24.99/mo annual ($45.99 mo) Pro
+best-ai-detector,1,Pangram Labs,Academic integrity & enterprise editorial,Limited free starter checks + 7-day trial,$15/mo annual ($20 monthly); $65/mo Pro; API $0.05/100 words
+best-ai-detector,1,Originality.ai,"Publishers, SEO teams, agencies",Limited signup credits,$12.95/mo annual ($14.95 monthly) Pro; ~$30 PAYG packs
+best-ai-detector,1,Copyleaks,"Education, enterprise & compliance",Limited free web/extension scans,$13.99/mo annual ($16.99 monthly) Personal; ~$74.99–$99.99/mo Pro
+best-ai-detector,1,Winston AI,"Teachers, SEO editors, agencies","2,000 credits (14-day trial)",From $18/mo Essential (team tiers higher)
+best-ai-detector,1,ZeroGPT,Casual spot-checks,"Free up to 15,000 chars/check",$14.99/mo Pro (annual tiers ~$8.99–$19.99+/mo)
+best-ai-detector,1,QuillBot AI Detector,Students & everyday writers,Free basic short checks,"$8.33/mo annual ($99.95/yr), $19.95/mo monthly"
+best-ai-detector,1,Sapling AI Detector,Support teams & light editorial,Up to 10 checks/day (5k chars),$12/mo annual ($144/yr) or $25/mo monthly
+best-ai-detector,2,GPTZero Premium (Annual),$12.99/mo (up to 300k words),$155.88/yr,"High-volume teachers, editors, solo reviewers"
+best-ai-detector,2,Pangram Labs Individual (Annual),$15.00/mo (up to 300k words),$180.00/yr,Low-FPR editorial & academic integrity checks
+best-ai-detector,2,Pangram Developer API,"$50.00/mo ($0.05 × 1,000 blocks)",$600.00/yr,Embedded CMS or submission-pipeline automation
+best-ai-detector,2,Copyleaks Personal (Annual),Needs 4× 25k-word base tier / upgrade to Pro,$899.88+/yr (Pro),Multi-format text + AI image compliance

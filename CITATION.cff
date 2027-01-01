@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "AI Tool Pricing, MCP Servers, Video & Smart Glasses Benchmarks (Dec 2026)"
+message: "If you use these datasets or charts, please cite Brel Digital and link to the relevant guide."
+type: dataset
+authors:
+  - name: "Brel Digital"
+    website: "https://www.breldigital.com/"
+date-released: "2026-12-31"
+url: "https://www.breldigital.com/articles/"
+license: CC-BY-4.0
+keywords:
+  - ai
+  - ai-tools
+  - llm-pricing
+  - mcp
+  - benchmarks
+  - dataset
+  - open-data
+abstract: "Open CSV/JSON datasets and comparison charts covering AI tool pricing, MCP server maintenance status, AI video generator free tiers, and AI glasses specifications, verified 2026-12-31."

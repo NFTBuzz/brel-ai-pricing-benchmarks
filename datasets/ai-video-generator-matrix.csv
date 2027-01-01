@@ -1,0 +1,11 @@
+Platform,Free Credits,Watermark (Free),Commercial License (Free?),Paid Entry (USD),Max Native Clip,Native Audio
+Google Veo 3.1 / Flow,50 credits/day (~5 Lite clips),SynthID imperceptible (+ preview marks),No on free consumer preview,AI Plus $4.99/mo; AI Pro $19.99/mo,4–8 sec (extendable),Yes (SFX/dialogue)
+OpenAI Sora,Discontinued,N/A,N/A,Retired Apr/Sep 2026,N/A,N/A
+Runway (Gen-4 / 4.5),125 credits one-time only,Visible Runway watermark,No (non-commercial),Standard $15/mo ($12/mo annual),2–10 sec,Lip-sync / partner tools
+Kling AI,~66 daily credits,Visible watermark,No (personal only),"Std $6.99 1st mo, then $8.80/mo",Up to 30 sec (2 min ext.),Yes (credit multiplier)
+Luma Ray / Dream Machine,Limited free trial credits,Visible attribution mark,No (personal only),Plus $30/mo ($300/yr),Short clips + loops,Limited / workflow
+Pika,0 monthly credits included,Watermark-free on all tiers,No (even with credit packs),Starter $10/mo ($8/mo annual),Short social clips,Audio tools bundled
+Hailuo (MiniMax),Small trial / daily bonus,Visible watermark,No (personal only),Standard ~$9.99–$14.99/mo,6–10 sec (up to 15s),Model-dependent
+Seedance (Dreamina),~120 daily credits (US),Visible Dreamina watermark,No on free tier,~$15–$19.90/mo starter,5s+ clips (multi-shot),Yes (adds 50–100% cr)
+Wan 2.1 / 2.2 (Open-Weight),Unlimited locally (GPU cost),None,Yes (Apache 2.0 weights),$0 software (cloud GPU optional),Hardware-dependent,Silent native (add post)
+PixVerse,60 sign-up + 30–60 daily,Visible PixVerse watermark,No (personal only),Standard ~$10/mo ($8/mo annual),~5 sec increments,Available on newer runs

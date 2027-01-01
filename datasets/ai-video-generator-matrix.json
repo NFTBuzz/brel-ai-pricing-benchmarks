@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "source_article": "best-ai-video-generator",
+    "verified": "2026-12-31"
+  },
+  "headers": [
+    "Platform",
+    "Free Credits",
+    "Watermark (Free)",
+    "Commercial License (Free?)",
+    "Paid Entry (USD)",
+    "Max Native Clip",
+    "Native Audio"
+  ],
+  "rows": [
+    {
+      "Platform": "Google Veo 3.1 / Flow",
+      "Free Credits": "50 credits/day (~5 Lite clips)",
+      "Watermark (Free)": "SynthID imperceptible (+ preview marks)",
+      "Commercial License (Free?)": "No on free consumer preview",
+      "Paid Entry (USD)": "AI Plus $4.99/mo; AI Pro $19.99/mo",
+      "Max Native Clip": "4–8 sec (extendable)",
+      "Native Audio": "Yes (SFX/dialogue)"
+    },
+    {
+      "Platform": "OpenAI Sora",
+      "Free Credits": "Discontinued",
+      "Watermark (Free)": "N/A",
+      "Commercial License (Free?)": "N/A",
+      "Paid Entry (USD)": "Retired Apr/Sep 2026",
+      "Max Native Clip": "N/A",
+      "Native Audio": "N/A"
+    },
+    {
+      "Platform": "Runway (Gen-4 / 4.5)",
+      "Free Credits": "125 credits one-time only",
+      "Watermark (Free)": "Visible Runway watermark",
+      "Commercial License (Free?)": "No (non-commercial)",
+      "Paid Entry (USD)": "Standard $15/mo ($12/mo annual)",
+      "Max Native Clip": "2–10 sec",
+      "Native Audio": "Lip-sync / partner tools"
+    },
+    {
+      "Platform": "Kling AI",
+      "Free Credits": "~66 daily credits",
+      "Watermark (Free)": "Visible watermark",
+      "Commercial License (Free?)": "No (personal only)",
+      "Paid Entry (USD)": "Std $6.99 1st mo, then $8.80/mo",
+      "Max Native Clip": "Up to 30 sec (2 min ext.)",
+      "Native Audio": "Yes (credit multiplier)"
+    },
+    {
+      "Platform": "Luma Ray / Dream Machine",
+      "Free Credits": "Limited free trial credits",
+      "Watermark (Free)": "Visible attribution mark",
+      "Commercial License (Free?)": "No (personal only)",
+      "Paid Entry (USD)": "Plus $30/mo ($300/yr)",
+      "Max Native Clip": "Short clips + loops",
+      "Native Audio": "Limited / workflow"
+    },
+    {
+      "Platform": "Pika",
+      "Free Credits": "0 monthly credits included",
+      "Watermark (Free)": "Watermark-free on all tiers",
+      "Commercial License (Free?)": "No (even with credit packs)",
+      "Paid Entry (USD)": "Starter $10/mo ($8/mo annual)",
+      "Max Native Clip": "Short social clips",
+      "Native Audio": "Audio tools bundled"
+    },
+    {
+      "Platform": "Hailuo (MiniMax)",
+      "Free Credits": "Small trial / daily bonus",
+      "Watermark (Free)": "Visible watermark",
+      "Commercial License (Free?)": "No (personal only)",
+      "Paid Entry (USD)": "Standard ~$9.99–$14.99/mo",
+      "Max Native Clip": "6–10 sec (up to 15s)",
+      "Native Audio": "Model-dependent"
+    },
+    {
+      "Platform": "Seedance (Dreamina)",
+      "Free Credits": "~120 daily credits (US)",
+      "Watermark (Free)": "Visible Dreamina watermark",
+      "Commercial License (Free?)": "No on free tier",
+      "Paid Entry (USD)": "~$15–$19.90/mo starter",
+      "Max Native Clip": "5s+ clips (multi-shot)",
+      "Native Audio": "Yes (adds 50–100% cr)"
+    },
+    {
+      "Platform": "Wan 2.1 / 2.2 (Open-Weight)",
+      "Free Credits": "Unlimited locally (GPU cost)",
+      "Watermark (Free)": "None",
+      "Commercial License (Free?)": "Yes (Apache 2.0 weights)",
+      "Paid Entry (USD)": "$0 software (cloud GPU optional)",
+      "Max Native Clip": "Hardware-dependent",
+      "Native Audio": "Silent native (add post)"
+    },
+    {
+      "Platform": "PixVerse",
+      "Free Credits": "60 sign-up + 30–60 daily",
+      "Watermark (Free)": "Visible PixVerse watermark",
+      "Commercial License (Free?)": "No (personal only)",
+      "Paid Entry (USD)": "Standard ~$10/mo ($8/mo annual)",
+      "Max Native Clip": "~5 sec increments",
+      "Native Audio": "Available on newer runs"
+    }
+  ]
+}

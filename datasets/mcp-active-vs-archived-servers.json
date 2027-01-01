@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "source_article": "best-mcp-servers",
+    "verified": "2026-12-31"
+  },
+  "headers": [
+    "Category",
+    "Server / Vendor",
+    "Repo or Remote Endpoint",
+    "Transport",
+    "Maintenance Status"
+  ],
+  "rows": [
+    {
+      "Category": "Code & PRs",
+      "Server / Vendor": "GitHub MCP Server",
+      "Repo or Remote Endpoint": "github/github-mcp-server / api.githubcopilot.com/mcp/",
+      "Transport": "Local or Remote HTTP",
+      "Maintenance Status": "Official (replaces archived npm pkg)"
+    },
+    {
+      "Category": "Live Docs",
+      "Server / Vendor": "Context7 (Upstash)",
+      "Repo or Remote Endpoint": "upstash/context7 (@upstash/context7-mcp)",
+      "Transport": "Local or Remote",
+      "Maintenance Status": "Official active"
+    },
+    {
+      "Category": "Browser QA",
+      "Server / Vendor": "Playwright MCP (Microsoft)",
+      "Repo or Remote Endpoint": "microsoft/playwright-mcp (@playwright/mcp)",
+      "Transport": "Local stdio",
+      "Maintenance Status": "Official active"
+    },
+    {
+      "Category": "Postgres",
+      "Server / Vendor": "Crystal DBA Postgres MCP",
+      "Repo or Remote Endpoint": "crystaldba/postgres-mcp",
+      "Transport": "Local / Self-hosted",
+      "Maintenance Status": "Active (replaces archived ref)"
+    },
+    {
+      "Category": "Multi-DB / SQLite",
+      "Server / Vendor": "Bytebase DBHub",
+      "Repo or Remote Endpoint": "bytebase/dbhub",
+      "Transport": "Local / Self-hosted",
+      "Maintenance Status": "Active (PG, MySQL, SQLite, DuckDB, etc.)"
+    },
+    {
+      "Category": "Team Chat",
+      "Server / Vendor": "Slack MCP Server",
+      "Repo or Remote Endpoint": "@slack/mcp-server (docs.slack.dev)",
+      "Transport": "Local / Vendor-managed",
+      "Maintenance Status": "Official active"
+    },
+    {
+      "Category": "Docs & Wiki",
+      "Server / Vendor": "Remote Notion MCP",
+      "Repo or Remote Endpoint": "https://mcp.notion.com/mcp",
+      "Transport": "Remote HTTP (OAuth)",
+      "Maintenance Status": "Official (local repo no longer supported)"
+    },
+    {
+      "Category": "Issue Tracking",
+      "Server / Vendor": "Linear MCP",
+      "Repo or Remote Endpoint": "https://mcp.linear.app/mcp",
+      "Transport": "Remote HTTP (OAuth)",
+      "Maintenance Status": "Official hosted"
+    },
+    {
+      "Category": "Payments",
+      "Server / Vendor": "Stripe MCP",
+      "Repo or Remote Endpoint": "https://mcp.stripe.com",
+      "Transport": "Remote HTTP (OAuth)",
+      "Maintenance Status": "Official hosted"
+    },
+    {
+      "Category": "Design-to-Code",
+      "Server / Vendor": "Figma MCP",
+      "Repo or Remote Endpoint": "https://mcp.figma.com/mcp",
+      "Transport": "Remote HTTP (OAuth)",
+      "Maintenance Status": "Official hosted"
+    },
+    {
+      "Category": "Observability",
+      "Server / Vendor": "Sentry MCP",
+      "Repo or Remote Endpoint": "@sentry/mcp-server / getsentry/sentry-mcp-stdio",
+      "Transport": "Local CLI or Remote",
+      "Maintenance Status": "Official active"
+    },
+    {
+      "Category": "Edge / Cloud",
+      "Server / Vendor": "Cloudflare MCP",
+      "Repo or Remote Endpoint": "https://mcp.cloudflare.com/mcp / cloudflare/workers-mcp",
+      "Transport": "Remote HTTP (OAuth)",
+      "Maintenance Status": "Official (Code Mode sandbox)"
+    },
+    {
+      "Category": "Web Search",
+      "Server / Vendor": "Brave Search MCP",
+      "Repo or Remote Endpoint": "brave/brave-search-mcp-server",
+      "Transport": "Local stdio",
+      "Maintenance Status": "Official (replaces archived ref)"
+    },
+    {
+      "Category": "AI Search",
+      "Server / Vendor": "Exa MCP Server",
+      "Repo or Remote Endpoint": "exa-labs/exa-mcp-server / https://mcp.exa.ai/mcp",
+      "Transport": "Local or Remote HTTP",
+      "Maintenance Status": "Official active"
+    },
+    {
+      "Category": "Scraping & Crawl",
+      "Server / Vendor": "Firecrawl MCP",
+      "Repo or Remote Endpoint": "firecrawl/firecrawl-mcp-server",
+      "Transport": "Local or Remote",
+      "Maintenance Status": "Official active"
+    },
+    {
+      "Category": "Automation",
+      "Server / Vendor": "Zapier MCP",
+      "Repo or Remote Endpoint": "zapier/mcp (hosted)",
+      "Transport": "Remote HTTP (OAuth)",
+      "Maintenance Status": "Official (10,000+ app actions)"
+    },
+    {
+      "Category": "Workflows",
+      "Server / Vendor": "n8n MCP",
+      "Repo or Remote Endpoint": "czlonkowski/n8n-mcp / nikolausm/n8n-mcp-server",
+      "Transport": "Local / Self-hosted",
+      "Maintenance Status": "Active community open source"
+    }
+  ]
+}

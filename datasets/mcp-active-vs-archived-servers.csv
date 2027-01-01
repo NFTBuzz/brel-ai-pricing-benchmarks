@@ -1,0 +1,18 @@
+Category,Server / Vendor,Repo or Remote Endpoint,Transport,Maintenance Status
+Code & PRs,GitHub MCP Server,github/github-mcp-server / api.githubcopilot.com/mcp/,Local or Remote HTTP,Official (replaces archived npm pkg)
+Live Docs,Context7 (Upstash),upstash/context7 (@upstash/context7-mcp),Local or Remote,Official active
+Browser QA,Playwright MCP (Microsoft),microsoft/playwright-mcp (@playwright/mcp),Local stdio,Official active
+Postgres,Crystal DBA Postgres MCP,crystaldba/postgres-mcp,Local / Self-hosted,Active (replaces archived ref)
+Multi-DB / SQLite,Bytebase DBHub,bytebase/dbhub,Local / Self-hosted,"Active (PG, MySQL, SQLite, DuckDB, etc.)"
+Team Chat,Slack MCP Server,@slack/mcp-server (docs.slack.dev),Local / Vendor-managed,Official active
+Docs & Wiki,Remote Notion MCP,https://mcp.notion.com/mcp,Remote HTTP (OAuth),Official (local repo no longer supported)
+Issue Tracking,Linear MCP,https://mcp.linear.app/mcp,Remote HTTP (OAuth),Official hosted
+Payments,Stripe MCP,https://mcp.stripe.com,Remote HTTP (OAuth),Official hosted
+Design-to-Code,Figma MCP,https://mcp.figma.com/mcp,Remote HTTP (OAuth),Official hosted
+Observability,Sentry MCP,@sentry/mcp-server / getsentry/sentry-mcp-stdio,Local CLI or Remote,Official active
+Edge / Cloud,Cloudflare MCP,https://mcp.cloudflare.com/mcp / cloudflare/workers-mcp,Remote HTTP (OAuth),Official (Code Mode sandbox)
+Web Search,Brave Search MCP,brave/brave-search-mcp-server,Local stdio,Official (replaces archived ref)
+AI Search,Exa MCP Server,exa-labs/exa-mcp-server / https://mcp.exa.ai/mcp,Local or Remote HTTP,Official active
+Scraping & Crawl,Firecrawl MCP,firecrawl/firecrawl-mcp-server,Local or Remote,Official active
+Automation,Zapier MCP,zapier/mcp (hosted),Remote HTTP (OAuth),"Official (10,000+ app actions)"
+Workflows,n8n MCP,czlonkowski/n8n-mcp / nikolausm/n8n-mcp-server,Local / Self-hosted,Active community open source

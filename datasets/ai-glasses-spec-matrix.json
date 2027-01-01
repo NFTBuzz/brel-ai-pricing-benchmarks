@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "source_article": "best-ai-glasses",
+    "verified": "2026-12-31"
+  },
+  "headers": [
+    "Model",
+    "Price (USD)",
+    "Display vs. Audio",
+    "Camera",
+    "Battery Life",
+    "Prescription (Rx)",
+    "Weight",
+    "Privacy LED / Status"
+  ],
+  "rows": [
+    {
+      "Model": "Ray-Ban Meta (Gen 2)",
+      "Price (USD)": "$379–$459",
+      "Display vs. Audio": "Audio-only",
+      "Camera": "12 MP ultra-wide (3K/30fps)",
+      "Battery Life": "Up to 8 hrs (+36–48 hrs case)",
+      "Prescription (Rx)": "Yes (Luxottica; varies by region)",
+      "Weight": "~49–53 g",
+      "Privacy LED / Status": "Physical capture LED; Shipping"
+    },
+    {
+      "Model": "Oakley Meta (HSTN / Vanguard)",
+      "Price (USD)": "~$399–$479",
+      "Display vs. Audio": "Audio-only (IPX4 sports)",
+      "Camera": "12 MP ultra-wide (3K)",
+      "Battery Life": "Up to 8 hrs (+48 hrs case)",
+      "Prescription (Rx)": "Yes (-12.00 to +6.00)",
+      "Weight": "Active wrap/round build",
+      "Privacy LED / Status": "Physical capture LED; Shipping"
+    },
+    {
+      "Model": "Meta Ray-Ban Display",
+      "Price (USD)": "$799 (+Neural Band; ~$999 w/ Rx)",
+      "Display vs. Audio": "Monocular right color HUD (600×600, 20° FOV)",
+      "Camera": "12 MP (3x zoom, live viewfinder)",
+      "Battery Life": "6–7 hrs (+24–28 hrs case; Band 18 hrs)",
+      "Prescription (Rx)": "Yes (~$200 upgrade)",
+      "Weight": "~68–70 g",
+      "Privacy LED / Status": "LED; disables capture if blocked; Shipping"
+    },
+    {
+      "Model": "Warby Parker / Android XR",
+      "Price (USD)": "$395 (Gentle Monster $449–$489)",
+      "Display vs. Audio": "Audio-only + Gemini visual AI",
+      "Camera": "12 MP",
+      "Battery Life": "Up to 9 hrs",
+      "Prescription (Rx)": "Yes (Warby Parker optical)",
+      "Weight": "~41 g",
+      "Privacy LED / Status": "LED + bystander face redaction; Shipped Dec 10, 2026"
+    },
+    {
+      "Model": "Even Realities G2",
+      "Price (USD)": "$599 (+~$159 Rx; R1 ring $249)",
+      "Display vs. Audio": "Binocular green Micro-LED (640×350, 1,200 nits)",
+      "Camera": "None (camera-free)",
+      "Battery Life": "Up to 2 days (+7 case charges)",
+      "Prescription (Rx)": "Yes (etched -12 to +12; FSA/HSA)",
+      "Weight": "~36 g",
+      "Privacy LED / Status": "No camera / no LED needed; Shipping"
+    },
+    {
+      "Model": "Rokid Glasses (Display)",
+      "Price (USD)": "~$699 (audio Style ~$199–$399)",
+      "Display vs. Audio": "Micro-LED HUD (up to 1,500 nits)",
+      "Camera": "12 MP (display model)",
+      "Battery Life": "All-day AI-tuned (varies w/ HUD)",
+      "Prescription (Rx)": "Optical inserts / adjustments",
+      "Weight": "~49 g (Style ~38.5 g)",
+      "Privacy LED / Status": "Indicator LED; Shipping"
+    },
+    {
+      "Model": "Halliday (G2)",
+      "Price (USD)": "$599 MSRP (promos ~$399)",
+      "Display vs. Audio": "Dual monochrome green HUD",
+      "Camera": "None (camera-free)",
+      "Battery Life": "All-day phone-tethered design",
+      "Prescription (Rx)": "Custom manufacturer Rx",
+      "Weight": "Light audio-HUD frame",
+      "Privacy LED / Status": "No camera / no LED needed; Shipping"
+    },
+    {
+      "Model": "Brilliant Labs Halo",
+      "Price (USD)": "~$399",
+      "Display vs. Audio": "0.2\" color micro-OLED",
+      "Camera": "640×480 low-power optical sensor",
+      "Battery Life": "Up to 14 hrs (300 mAh dual cells)",
+      "Prescription (Rx)": "Custom optical partner Rx",
+      "Weight": "~40+ g",
+      "Privacy LED / Status": "Open-source sensor/indicator; Shipping"
+    },
+    {
+      "Model": "Solos AirGo V",
+      "Price (USD)": "From $299",
+      "Display vs. Audio": "Audio-only (modular temples)",
+      "Camera": "16 MP (2K FHD video)",
+      "Battery Life": "Up to 10 hrs active",
+      "Prescription (Rx)": "Frame/lens options",
+      "Weight": "Not officially published",
+      "Privacy LED / Status": "Capture indicator; Shipping"
+    }
+  ]
+}
